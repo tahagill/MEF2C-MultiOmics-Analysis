@@ -7,14 +7,32 @@
 **/*.fq
 **/*.fa
 **/*.fa.fai
+**/*.fasta
+**/*.fasta.fai
+
+# Genome annotation files (VERY LARGE)
+**/*.gtf
 **/*.gtf.gz
-**/*.zip
-**/*.tar.gz
+**/*.gff
+**/*.gff.gz
 
 # Genome index files
 **/*.bt2
 **/*.ht2
 **/*.ht2l
+
+# Compressed archives
+**/*.zip
+**/*.tar.gz
+**/*.tar.bz2
+**/*.7z
+
+# Raw data directories
+**/raw_sra/
+**/raw_fastq/
+**/trimmed_fastq/
+**/aligned_*/
+**/genome_index/
 
 # Temporary and intermediate files
 **/tmp/
@@ -22,7 +40,7 @@
 **/*.tmp
 **/*.temp
 
-# Log files (except important ones)
+# Log files
 **/*.log
 **/logs/
 
@@ -32,20 +50,24 @@ Thumbs.db
 *.swp
 *.swo
 *~
+._*
 
 # R environment and cache
 .Rhistory
 .RData
 .Rproj.user/
+*.Rproj
 
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
 
-# Specific large directories to exclude
-**/raw_sra/
-**/raw_fastq/
-**/trimmed_fastq/
-**/aligned_*/
-**/genome_index/hisat2/hg38_hisat2_index.tar.gz
-**/genome_index/hg38/bowtie2/GRCh38_noalt_as.zip
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Environment files (except the ones we want to keep)
+!.env.example
+*.env
