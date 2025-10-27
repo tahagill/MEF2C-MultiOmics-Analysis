@@ -1,0 +1,7 @@
+GitHub Repository: https://github.com/tahagill/MEF2C-ChIP-seq-Analysis
+
+This repository contains:
+- Complete analysis code and scripts
+- Full computational pipeline
+- Additional results and data
+- Documentation for reproducibility

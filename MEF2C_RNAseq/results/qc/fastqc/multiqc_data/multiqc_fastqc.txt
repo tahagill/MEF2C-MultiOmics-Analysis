@@ -1,0 +1,9 @@
+Sample	Filename	File type	Encoding	Total Sequences	Total Bases	Sequences flagged as poor quality	Sequence length	%GC	total_deduplicated_percentage	avg_sequence_length	median_sequence_length	basic_statistics	per_base_sequence_quality	per_tile_sequence_quality	per_sequence_quality_scores	per_base_sequence_content	per_sequence_gc_content	per_base_n_content	sequence_length_distribution	sequence_duplication_levels	overrepresented_sequences	adapter_content
+SRR29487748	SRR29487748.fastq	Conventional base calls	Sanger / Illumina 1.9	23028647.0	1.7 Gbp	0.0	76.0	49.0	30.95725088803646	76.0	76	pass	pass	warn	pass	fail	pass	pass	pass	fail	pass	pass
+SRR29487749	SRR29487749.fastq	Conventional base calls	Sanger / Illumina 1.9	27887799.0	2.1 Gbp	0.0	76.0	49.0	34.155032219714805	76.0	76	pass	pass	warn	pass	fail	pass	pass	pass	fail	pass	pass
+SRR29487750	SRR29487750.fastq	Conventional base calls	Sanger / Illumina 1.9	16803860.0	1.2 Gbp	0.0	76.0	48.0	49.545262549156874	76.0	76	pass	pass	pass	pass	fail	pass	pass	pass	fail	warn	pass
+SRR29487754	SRR29487754.fastq	Conventional base calls	Sanger / Illumina 1.9	17258829.0	1.3 Gbp	0.0	76.0	44.0	21.2134630777899	76.0	76	pass	pass	pass	pass	warn	pass	pass	pass	fail	warn	pass
+SRR29487762	SRR29487762.fastq	Conventional base calls	Sanger / Illumina 1.9	19379665.0	1.4 Gbp	0.0	76.0	53.0	40.9583147081728	76.0	76	pass	pass	pass	pass	warn	pass	pass	pass	fail	warn	pass
+SRR29487763	SRR29487763.fastq	Conventional base calls	Sanger / Illumina 1.9	25321497.0	1.9 Gbp	0.0	76.0	50.0	42.15793775187184	76.0	76	pass	pass	warn	pass	fail	pass	pass	pass	fail	pass	pass
+SRR29487766	SRR29487766.fastq	Conventional base calls	Sanger / Illumina 1.9	20912123.0	1.5 Gbp	0.0	76.0	49.0	35.2007120748306	76.0	76	pass	pass	warn	pass	fail	pass	pass	pass	fail	pass	pass
+SRR29487768	SRR29487768.fastq	Conventional base calls	Sanger / Illumina 1.9	26443834.0	2 Gbp	0.0	76.0	51.0	11.011894558007182	76.0	76	pass	pass	warn	pass	fail	pass	pass	pass	fail	warn	pass

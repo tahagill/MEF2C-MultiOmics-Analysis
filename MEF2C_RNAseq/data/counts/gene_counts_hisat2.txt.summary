@@ -1,0 +1,15 @@
+Status	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487748_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487749_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487750_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487754_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487762_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487763_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487766_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_hisat2/SRR29487768_sorted.bam
+Assigned	15496136	18321968	11106202	10006652	12967332	16375482	13544873	17754571
+Unassigned_Unmapped	451836	556813	358279	599687	365506	502090	439388	600919
+Unassigned_Read_Type	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	3493841	4493126	2626067	2801028	2987545	4343593	3539274	4211090
+Unassigned_Secondary	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	4185659	5503691	3274860	4749889	3520532	5208437	4265433	4674112
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	1620844	1880623	1107533	825328	1370351	1631882	1370228	1839571

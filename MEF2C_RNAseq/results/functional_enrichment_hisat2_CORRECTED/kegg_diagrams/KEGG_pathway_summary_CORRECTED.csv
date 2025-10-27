@@ -1,0 +1,8 @@
+"Pathway","KEGG_ID","Significance","Key_Validated_Genes","Biological_Interpretation","Data_Quality"
+"Fc gamma R-mediated phagocytosis","hsa04666","***","FCGR3A, FCGR2A, PIGR, VAV2, VAV3","MEF2C loss → impaired antibody-mediated phagocytosis → immune suppression","STATISTICALLY VALID"
+"Axon guidance","hsa04360","***","DSCAM, SEMA3A, NRP1, CXCL12","MEF2C loss → disrupted axon guidance → synaptic connectivity defects","STATISTICALLY VALID"
+"Chemokine signaling","hsa04062","***","CXCR3, CCL24, CCR3, CXCL12","MEF2C loss → altered chemotaxis → improper microglial positioning","STATISTICALLY VALID"
+"Phagosome","hsa04145","***","FCGR3A, TLR4, FCGR2A, C3, RAB7B","MEF2C loss → reduced phagocytic capacity → accumulation of debris","STATISTICALLY VALID"
+"Neuroactive ligand-receptor interaction","hsa04080","**","GRIN3A, KCNQ3, EDNRA","MEF2C loss → disrupted signaling → impaired immune-synaptic crosstalk","STATISTICALLY VALID"
+"NF-kappa B signaling","hsa04064","**","CARD11, TLR4, TNFRSF11A, RELB","MEF2C loss → altered immune signaling → inflammation dysregulation","STATISTICALLY VALID"
+"Osteoclast differentiation","hsa04380","***","FCGR3A, TNFRSF11A, TNFSF11, CALCR","MEF2C loss → bone remodeling pathway affected → unexpected connection","STATISTICALLY VALID"

@@ -1,0 +1,15 @@
+Status	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487748_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487749_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487750_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487754_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487762_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487763_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487766_sorted.bam	/home/yabanci/pheonix/MEF2C_RNAseq/data/aligned_bam/SRR29487768_sorted.bam
+Assigned	16063174	19094701	11670869	11874970	13581347	17613846	14234698	18734677
+Unassigned_Unmapped	2217836	2606271	1544957	1310228	1883213	2390922	1949230	2666374
+Unassigned_Read_Type	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	0	0	0	0	0	0	0	0
+Unassigned_Secondary	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	3265246	4433678	2546331	3169635	2604603	3781348	3458321	3295516
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	1479700	1740738	1039066	876433	1258918	1525987	1266719	1709949

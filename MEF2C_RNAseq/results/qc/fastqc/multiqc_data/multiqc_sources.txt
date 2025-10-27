@@ -1,0 +1,9 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR29487762	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487762_fastqc.zip
+FastQC	all_sections	SRR29487750	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487750_fastqc.zip
+FastQC	all_sections	SRR29487754	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487754_fastqc.zip
+FastQC	all_sections	SRR29487748	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487748_fastqc.zip
+FastQC	all_sections	SRR29487766	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487766_fastqc.zip
+FastQC	all_sections	SRR29487768	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487768_fastqc.zip
+FastQC	all_sections	SRR29487749	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487749_fastqc.zip
+FastQC	all_sections	SRR29487763	/home/yabanci/pheonix/MEF2C_RNAseq/results/qc/fastqc/SRR29487763_fastqc.zip
